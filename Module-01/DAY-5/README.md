@@ -1,53 +1,53 @@
-# Ex.No:1(E)  STATIC VARIABLE
+# Ex.No:1(E) STRINGS AND MATH FUNCTION
 
+## QUESTION:
+Write a Java program to calculate the power of a given number.
 ## AIM:
-To write a Java program that determines whether a given number is odd or even using a static method. The input number is passed directly to the method, and the result is printed using simple conditional logic.
+To write a Java program to compute the power of a number using the Math.pow() function in Java.
 
 ## ALGORITHM :
-1. Start the program.
+1.	Start the program.
+2.	Import the necessary package 'java.util'
+3.	Read the base value from the user.
+4. Read the exponent value from the user.
+5. Use the Math.pow(base, exponent) function to calculate the power.
+6. Display the result.
+7. Stop the program.
 
-2. Define a class named `Main`.
 
-3. In the `main()` method:
-   a) Declare an integer variable `num` and assign it the value `7`.
-   b) Call the static method `find_Oddeven(num)` and pass `num` as an argument.
 
-4. Define a static method named `find_Oddeven(int num)`:
-   a) Check if `num % 2 == 0`.
-      - If true, print "`num` is even".
-      - Otherwise, print "`num` is odd".
-
-5. End the program.
 
 
 ## PROGRAM:
  ```
 /*
-Program to implement a Static Variable using Java
-Developed by: SANTHOSH V
-RegisterNumber: 212224230252
+Program to implement variables and Operators using Java
+Developed by: DEEPAKK CR 
+RegisterNumber:  212224040059
 */
 ```
 
-## Sourcecode.java:
+## SOURCE CODE:
 ```
-import java.util.Scanner;
-public class Main{
-public static void main (String[] args){
-int num=7;
-find_Oddeven(num);
-}
+import java.util.*;
 
-static void find_Oddeven(int num){
-  if(num%2==0) 
-      System.out.println(num+" is even"); 
-  else 
-      System.out.println(num+" is odd");
- }
+public class PowerCalculation {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double base = sc.nextDouble();
+        double exponent = sc.nextDouble();
+        double result = Math.pow(base, exponent);
+
+        System.out.println(base + " raised to the power of " + exponent + " is: " + result);
+    }
 }
 ```
+
+
 ## OUTPUT:
-![image](https://github.com/user-attachments/assets/8f7cdb15-9d19-4cc3-8d20-2c0a25af9899)
+<img width="916" height="243" alt="image" src="https://github.com/user-attachments/assets/4e3c804a-c09f-4d85-9a89-29c81bd602c8" />
+
+
 
 ## RESULT:
-Thus, the Java program to check whether a number is odd or even using a static method with a fixed input value (7) is successfully created and executed.
+Thus, the Java program to calculate the power of a given number using Math function was successfully executed.
