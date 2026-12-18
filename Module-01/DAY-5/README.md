@@ -22,7 +22,7 @@ To write a Java program to compute the power of a number using the Math.pow() fu
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: DEEPAKK CR 
+Developed by: DEEPAKK C R
 RegisterNumber:  212224040059
 */
 ```
