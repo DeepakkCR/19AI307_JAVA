@@ -1,36 +1,22 @@
-# Ex.No:1(D) USER DEFINED METHOD.
+# Ex.No:1(D) ARRAYS
+
+## QUESTION:
+Write a Java program to find the index of a given element in an array.
 
 ## AIM:
-To write a Java program to calculate and print the area of a circle by defining an instance method and using local variables. The class name is Area, the method name is calculateArea(), and the return type is void.
+To write a Java program that finds the index position of a specified element from a given array.
 
 ## ALGORITHM :
-1. Start the program.
-
-2. Import the `java.util` package.
-
-3. Define a class named `Area`.
-
-4. Declare an instance method named `calculateArea()` with return type `void`.
-
-5. Inside the method:
-   
-   a) Create a `Scanner` object to read user input.
-   
-   b) Declare local variables `radius` and `cirarea`.
-   
-   c) Read the radius value from the user.
-   
-   d) Calculate the area using the formula `3.14 * radius * radius`.
-   
-   e) Print the calculated area.
-
-6. In the `main` method:
-   
-   a) Create an object of the `Area` class.
-   
-   b) Call the `calculateArea()` method using the object.
-
-7. End the program.
+1.	Start the program.
+2.	Import the necessary package 'java.util'
+3.	Read the size of the array from the user.
+4. Create an array of the given size.
+5. Read the array elements from the user and store them in the array.
+6. Read the element to be searched.
+7. Traverse the array and compare each element with the search element.
+8. If matched, print the index position and terminate.
+9. If not found, display "Element not found".
+10. Stop the program.
 
 
 
@@ -39,33 +25,62 @@ To write a Java program to calculate and print the area of a circle by defining 
 ## PROGRAM:
  ```
 /*
-Program to implement a User Defined Method using Java
-Developed by: C.R.DEEPAKK
-RegisterNumber: 212224040059
+Program to implement variables and Operators using Java
+Developed by: DEEPAKK C R 
+RegisterNumber:  212224040059
 */
 ```
 
-## Sourcecode.java:
-```   
+
+## SOURCE CODE:
+```
 import java.util.*;
-public class Area {
-        double calculateArea()
+public class Main
+{
+    public static void main(String args[])
     {
-        double radius,cirarea;
         Scanner sc=new Scanner(System.in);
-        radius=sc.nextDouble();
-        cirarea=3.14*radius*radius;
-        return cirarea;
-    }
-        public static void main(String[] args) {
-       Area obj=new Area();
-       double area=obj.calculateArea();
-       System.out.println("Area of Circle is "+area);
+        int n=sc.nextInt();
+        int[] arr=new int[n];
+        for(int i=0;i<n;i++)
+        {
+            arr[i]=sc.nextInt();
+        }
+        int key=sc.nextInt();
+        int index=-1;
+        for(int i=0;i<n;i++)
+        {
+            if(arr[i]==key)
+            {
+                index=i;
+                break;
+            }
+        }
+        
+        if(index!=-1)
+        {
+            
+            System.out.println(index);
+        }
+        else{
+            System.out.println("Element not found");
+        }
     }
 }
 ```
+
+
+
+
+
+
+
 ## OUTPUT:
-![image](https://github.com/user-attachments/assets/ed252e49-6612-47ca-b513-113432021f3c)
+
+
+<img width="537" height="516" alt="image" src="https://github.com/user-attachments/assets/ddf330f6-7add-46c9-bd6c-4ba01ce607db" />
+
+
 
 ## RESULT:
-Thus, the Java program to calculate the area of a circle using an instance method and local variables with a void return type is successfully created and executed.
+Thus, the Java program to find the index of a given element in an array was successfully executed.
